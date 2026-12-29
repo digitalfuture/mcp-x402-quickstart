@@ -1,0 +1,40 @@
+{
+  "mcpServers": {
+    "agentguard": {
+      "serverUrl": "https://agentguard.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "agentproof": {
+      "serverUrl": "https://agentproof.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "chaindecode": {
+      "serverUrl": "https://chaindecode.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "filingfeed": {
+      "serverUrl": "https://filingfeed.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "pkgshield": {
+      "serverUrl": "https://pkgshield.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "scrubfix": {
+      "serverUrl": "https://scrubfix.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "finmath": {
+      "serverUrl": "https://finmath.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "agentlint": {
+      "serverUrl": "https://agentlint.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "docparse": {
+      "serverUrl": "https://docparse.cloud.run/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    }
+  }
+}

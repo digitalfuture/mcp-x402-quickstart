@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "agentguard": {
+      "type": "http",
+      "url": "https://agentguard.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "agentproof": {
+      "type": "http",
+      "url": "https://agentproof.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "chaindecode": {
+      "type": "http",
+      "url": "https://chaindecode.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "filingfeed": {
+      "type": "http",
+      "url": "https://filingfeed.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "pkgshield": {
+      "type": "http",
+      "url": "https://pkgshield.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "scrubfix": {
+      "type": "http",
+      "url": "https://scrubfix.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "finmath": {
+      "type": "http",
+      "url": "https://finmath.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "agentlint": {
+      "type": "http",
+      "url": "https://agentlint.pulauberapi.workers.dev/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "docparse": {
+      "type": "http",
+      "url": "https://docparse.cloud.run/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    }
+  }
+}
