@@ -33,7 +33,7 @@ Connect **all 10 production Remote MCP & `x402 v2` APIs** (58 annotated `verb_no
 | **FinMath** | `https://finmath.pulauberapi.workers.dev/mcp` | Exact VAT/GST/sales-tax math, ISO IBAN/SWIFT/LEI validator & business days | `$0.001` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/finmath-x402) |
 | **AgentLint** | `https://agentlint.pulauberapi.workers.dev/mcp` | x402 v1/v2, Official MCP `server.json` & A2A/OpenAPI 3.1.0 spec validator | `$0.001` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentlint-x402) |
 | **DocParse** | `https://docparse.cloud.run/mcp` | Zero-dep PDF, DOCX, XLSX & HTML to clean Markdown & JSON/CSV tables (Cloud Run) | `$0.002–$0.005` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/docparse-x402) |
-| **DocForge** | `https://docforge.cloud.run/mcp` | Zero-dep binary PDF 1.4 reports, integer-cent Invoices, DOCX & XLSX `=SUM()` generator (Cloud Run) | `$0.003–$0.005` | [x402scan](https://www.x402scan.com/server/a1a8440b-38f1-426d-9556-ec1809a0e2d1) |
+| **DocForge** | `https://docforge.cloud.run/mcp` | Zero-dep binary PDF 1.4 reports, integer-cent Invoices, DOCX & XLSX `=SUM()` generator (Cloud Run) | `$0.003–$0.005` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/docforge-x402) |
 
 ---
 
