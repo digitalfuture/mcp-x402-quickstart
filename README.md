@@ -1,6 +1,6 @@
 # DigitalFuture MCP & x402 Quickstart
 
-Connect **all 11 production Remote MCP & `x402 v2` APIs** (65 annotated `verb_noun` tools, Glama 10/10 Grade A, 100% uptime) to **Claude Code, Cursor, Claude Desktop, Windsurf, LangGraph, OpenAI Agents SDK, Node.js, or Python** in **30 seconds**.
+Connect **all 11 production Remote MCP & `x402 v2` APIs** (65 annotated `verb_noun` tools, Glama 11/11 verified · 10/10 Grade A, 100% uptime) to **Claude Code, Cursor, Claude Desktop, Windsurf, LangGraph, OpenAI Agents SDK, Node.js, or Python** in **30 seconds**.
 
 - **Brand Portal:** https://digitalfuture.cloud.run (mirror: https://digitalfuture.github.io)
 - **Live x402 Ecosystem Report (579 endpoints):** https://agentguard.pulauberapi.workers.dev/report
@@ -34,7 +34,7 @@ Connect **all 11 production Remote MCP & `x402 v2` APIs** (65 annotated `verb_no
 | **AgentLint** | `https://agentlint.pulauberapi.workers.dev/mcp` | x402 v1/v2, Official MCP `server.json` & A2A/OpenAPI 3.1.0 spec validator | `$0.001` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentlint-x402) |
 | **DocParse** | `https://docparse.cloud.run/mcp` | Zero-dep PDF, DOCX, XLSX & HTML to clean Markdown & JSON/CSV tables (Cloud Run) | `$0.002–$0.005` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/docparse-x402) |
 | **DocForge** | `https://docforge.cloud.run/mcp` | Zero-dep binary PDF 1.4 reports, integer-cent Invoices, DOCX & XLSX `=SUM()` generator (Cloud Run) | `$0.003–$0.005` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/docforge-x402) |
-| **SanctionsGuard** | `https://sanctionsguard.cloud.run/mcp` | Live OFAC SDN, UN, EU & UK sanctions entity & crypto-wallet AML screener (Cloud Run) | `$0.01–$0.05` | [GitHub](https://github.com/digitalfuture/sanctionsguard-x402) |
+| **SanctionsGuard** | `https://sanctionsguard.cloud.run/mcp` | Live OFAC SDN, UN, EU & UK sanctions entity & crypto-wallet AML screener (Cloud Run) | `$0.01–$0.05` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/sanctionsguard-x402) |
 
 ---
 
