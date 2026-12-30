@@ -1,6 +1,6 @@
 # DigitalFuture MCP & x402 Quickstart
 
-Connect **all 11 production Remote MCP & `x402 v2` APIs** (65 annotated `verb_noun` tools, Glama 11/11 verified · 10/10 Grade A, 100% uptime) to **Claude Code, Cursor, Claude Desktop, Windsurf, LangGraph, OpenAI Agents SDK, Node.js, or Python** in **30 seconds**.
+Connect **all 11 production Remote MCP & `x402 v2` APIs** (65 annotated `verb_noun` tools, Glama 11/11 Grade A · avg 4.17/5.0, 100% uptime) to **Claude Code, Cursor, Claude Desktop, Windsurf, LangGraph, OpenAI Agents SDK, Node.js, or Python** in **30 seconds**.
 
 - **Brand Portal:** https://digitalfuture.cloud.run (mirror: https://digitalfuture.github.io)
 - **Live x402 Ecosystem Report (579 endpoints):** https://agentguard.pulauberapi.workers.dev/report
