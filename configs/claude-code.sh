@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Optional: set your shared Polar.sh prepaid key (works across all 10 services).
+# Optional: set your shared Polar.sh prepaid key (works across all 11 services).
 # Buy credits ($5/$10/$20, never expires):
 # https://buy.polar.sh/polar_cl_FJa66QZyMpP1QpVxGxYcrYiz4Qd4GBmGywNSV1uySi6
 KEY="${DIGITALFUTURE_API_KEY:-}"
@@ -25,6 +25,7 @@ add_server scrubfix    "https://scrubfix.pulauberapi.workers.dev/mcp"
 add_server finmath     "https://finmath.pulauberapi.workers.dev/mcp"
 add_server agentlint   "https://agentlint.pulauberapi.workers.dev/mcp"
 add_server docparse    "https://docparse.cloud.run/mcp"
-add_server docforge    "https://docforge.cloud.run/mcp"
+add_server docforge       "https://docforge.cloud.run/mcp"
+add_server sanctionsguard "https://sanctionsguard.cloud.run/mcp"
 
-echo "Added all 10 DigitalFuture Remote MCP servers to Claude Code."
+echo "Added all 11 DigitalFuture Remote MCP servers to Claude Code."

@@ -59,6 +59,12 @@
       "headers": {
         "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
       }
+    },
+    "sanctionsguard": {
+      "url": "https://sanctionsguard.cloud.run/mcp",
+      "headers": {
+        "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
+      }
     }
   }
 }

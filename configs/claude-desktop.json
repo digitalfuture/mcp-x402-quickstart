@@ -49,6 +49,11 @@
       "type": "http",
       "url": "https://docforge.cloud.run/mcp",
       "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "sanctionsguard": {
+      "type": "http",
+      "url": "https://sanctionsguard.cloud.run/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
     }
   }
 }
