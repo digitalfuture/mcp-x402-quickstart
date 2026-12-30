@@ -44,6 +44,11 @@
       "type": "http",
       "url": "https://docparse.cloud.run/mcp",
       "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "docforge": {
+      "type": "http",
+      "url": "https://docforge.cloud.run/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
     }
   }
 }

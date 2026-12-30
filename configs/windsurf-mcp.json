@@ -35,6 +35,10 @@
     "docparse": {
       "serverUrl": "https://docparse.cloud.run/mcp",
       "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "docforge": {
+      "serverUrl": "https://docforge.cloud.run/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
     }
   }
 }
