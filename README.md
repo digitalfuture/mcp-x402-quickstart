@@ -90,7 +90,7 @@ See [`examples/openai_agents_mcp.py`](./examples/openai_agents_mcp.py).
 
 ## 5. Offline Skills & Additional Marketplaces
 
-- **Agensi.io (`9/9 LIVE` offline standalone skills + 4 discounted bundles `$24 / $15 / $13 / $9`):** https://www.agensi.io/creators/digitalfuture
+- **Agensi.io (`11/11 LIVE` offline standalone skills + 5 discounted bundles `$24 / $15 / $13 / $12 / $9`):** https://www.agensi.io/creators/digitalfuture
 - **Apify Store (`5/5` Pay-Per-Event Actors, `$0.005–$0.01/run`):** https://apify.com/digitalfuture
 - **MCPRush (`8/8` claimed):** https://mcprush.com/digitalfuture
 - **Agents Index (`8/8 Verified + Partner badge LIVE`):** https://agentsindex.org/agents/io-github-digitalfuture-agentguard-x402/
