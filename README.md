@@ -1,9 +1,9 @@
 # DigitalFuture MCP & x402 Quickstart
 
-Connect **all 11 production Remote MCP & `x402 v2` APIs** (65 annotated `verb_noun` tools, Glama 11/11 Grade A · avg 4.17/5.0, 100% uptime) to **Claude Code, Cursor, Claude Desktop, Windsurf, LangGraph, OpenAI Agents SDK, Node.js, or Python** in **30 seconds**.
+Connect **all 11 production Remote MCP & `x402 v2` APIs** (66 annotated `verb_noun` tools, Glama 11/11 Grade A · avg 4.17/5.0, 100% uptime) to **Claude Code, Cursor, Claude Desktop, Windsurf, LangGraph, OpenAI Agents SDK, Node.js, or Python** in **30 seconds**.
 
 - **Brand Portal:** https://digitalfuture.cloud.run (mirror: https://digitalfuture.github.io)
-- **Live x402 Ecosystem Report (579 endpoints):** https://agentguard.pulauberapi.workers.dev/report
+- **Live x402 Ecosystem Report (629 endpoints):** https://agentguard.pulauberapi.workers.dev/report
 - **Hybrid ML Benchmark (F1 `0.9436`, ROC-AUC `0.9897`):** https://agentguard.pulauberapi.workers.dev/benchmark
 
 ---
@@ -24,7 +24,7 @@ Connect **all 11 production Remote MCP & `x402 v2` APIs** (65 annotated `verb_no
 
 | Service | Remote MCP (`streamable-http`) | What It Does | Price / Call | Glama / Catalog |
 | :--- | :--- | :--- | :---: | :--- |
-| **AgentGuard + Pulse** | `https://agentguard.pulauberapi.workers.dev/mcp` | Hybrid ML MCP security, x402 auditor, URL sanitizer & live 579-endpoint radar | `$0.001–$0.005` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentguard-x402) |
+| **AgentGuard + Pulse** | `https://agentguard.pulauberapi.workers.dev/mcp` | Hybrid ML MCP security, x402 auditor, URL sanitizer & live 629-endpoint radar | `$0.001–$0.005` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentguard-x402) |
 | **AgentProof** | `https://agentproof.pulauberapi.workers.dev/mcp` | Ed25519 web attestation, A2A JSON notary & signed URL diff oracle | `$0.001–$0.003` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentproof-x402) |
 | **ChainDecode** | `https://chaindecode.pulauberapi.workers.dev/mcp` | EVM/Base calldata decoder, ABI lookup & pre-flight approval risk auditor | `$0.002–$0.003` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/chaindecode-x402) |
 | **FilingFeed** | `https://filingfeed.pulauberapi.workers.dev/mcp` | SEC EDGAR filings, normalized US-GAAP XBRL financials & US Federal Register | `$0.002–$0.003` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/filingfeed-x402) |
@@ -34,7 +34,7 @@ Connect **all 11 production Remote MCP & `x402 v2` APIs** (65 annotated `verb_no
 | **AgentLint** | `https://agentlint.pulauberapi.workers.dev/mcp` | x402 v1/v2, Official MCP `server.json` & A2A/OpenAPI 3.1.0 spec validator | `$0.001` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/agentlint-x402) |
 | **DocParse** | `https://docparse.cloud.run/mcp` | Zero-dep PDF, DOCX, XLSX & HTML to clean Markdown & JSON/CSV tables (Cloud Run) | `$0.002–$0.005` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/docparse-x402) |
 | **DocForge** | `https://docforge.cloud.run/mcp` | Zero-dep binary PDF 1.4 reports, integer-cent Invoices, DOCX & XLSX `=SUM()` generator (Cloud Run) | `$0.003–$0.005` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/docforge-x402) |
-| **SanctionsGuard** | `https://sanctionsguard.cloud.run/mcp` | Live OFAC SDN, UN, EU & UK sanctions entity & crypto-wallet AML screener (Cloud Run) | `$0.01–$0.05` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/sanctionsguard-x402) |
+| **SanctionsGuard** | `https://sanctionsguard.cloud.run/mcp` | OFAC SDN, UN, EU & UK sanctions, 2,530 ScamSniffer drainers & Level 1.5 RPC 1-hop crypto-wallet AML screener (Cloud Run) | `$0.01–$0.05` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/sanctionsguard-x402) |
 
 ---
 
@@ -92,8 +92,8 @@ See [`examples/openai_agents_mcp.py`](./examples/openai_agents_mcp.py).
 
 - **Agensi.io (`11/11 LIVE` offline standalone skills + 5 discounted bundles `$24 / $15 / $13 / $12 / $9`):** https://www.agensi.io/creators/digitalfuture
 - **Apify Store (`5/5` Pay-Per-Event Actors, `$0.005–$0.01/run`):** https://apify.com/digitalfuture
-- **MCPRush (`8/8` claimed):** https://mcprush.com/digitalfuture
-- **Agents Index (`8/8 Verified + Partner badge LIVE`):** https://agentsindex.org/agents/io-github-digitalfuture-agentguard-x402/
+- **MCPRush (`11/11`: `7 live`, `4 checking`, `10/11 Grade A`):** https://mcprush.com/digitalfuture
+- **Agents Index (`11/11 Verified + Partner badge LIVE`):** https://agentsindex.org/agents/io-github-digitalfuture-agentguard-x402/
 
 ## License
 MIT
