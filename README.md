@@ -96,6 +96,21 @@ See [`examples/langgraph_mcp_agent.py`](./examples/langgraph_mcp_agent.py) — l
 ### OpenAI Agents SDK (`MCPServerStreamableHttp`)
 See [`examples/openai_agents_mcp.py`](./examples/openai_agents_mcp.py).
 
+### SignalFeed Copy-Rebalancer & Local Offline Ed25519 Verifier
+Zero-dependency non-custodial starters that transparently separate historical `backfillImportedTrades` (`2,858` trades) from forward `liveCommittedTrades` (Ed25519 commit-then-reveal proofs anchored every 6 hours to GitHub at [`anchors/commitments.jsonl`](https://github.com/digitalfuture/signalfeed-mcp/blob/main/anchors/commitments.jsonl)):
+
+```bash
+# Node.js 20+: 100% local offline WebCrypto SHA-256 + Ed25519 verification
+node examples/signalfeed_copy_agent.mjs
+
+# Python 3 stdlib: track record + verify open/closed commitments
+python examples/signalfeed_copy_agent.py
+
+# Optional paid paper-rebalance dry-run ($0.05 via shared DF_LIVE_ or sig_live_ key):
+DIGITALFUTURE_API_KEY="DF_LIVE_-..." node examples/signalfeed_copy_agent.mjs --equity 10000
+DIGITALFUTURE_API_KEY="DF_LIVE_-..." python examples/signalfeed_copy_agent.py --equity 10000
+```
+
 ---
 
 ## 5. Offline Skills & Additional Marketplaces

@@ -2,7 +2,7 @@
 // Run: node examples/node-quickstart.mjs
 // Optional paid call: DIGITALFUTURE_API_KEY="DF_LIVE_-..." node examples/node-quickstart.mjs
 
-const AGENTGUARD = "https://agentguard.pulauberapi.workers.dev";
+const AGENTGUARD = "https://guard.digitalfuture.app";
 const DOCPARSE = "https://docparse.cloud.run";
 const API_KEY = process.env.DIGITALFUTURE_API_KEY || "";
 

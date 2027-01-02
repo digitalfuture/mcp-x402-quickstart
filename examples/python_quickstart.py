@@ -8,7 +8,7 @@ import json
 import os
 import urllib.request
 
-AGENTGUARD = "https://agentguard.pulauberapi.workers.dev"
+AGENTGUARD = "https://guard.digitalfuture.app"
 DOCPARSE = "https://docparse.cloud.run"
 API_KEY = os.environ.get("DIGITALFUTURE_API_KEY", "").strip()
 
