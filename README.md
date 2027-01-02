@@ -1,10 +1,10 @@
 # DigitalFuture MCP & x402 Quickstart
 
-Connect **all 14 production Remote MCP & `x402 v2` APIs** (88+ annotated `verb_noun` tools, Glama 11/11 Grade A · avg 4.17/5.0 + 3 new crypto oracles, 100% uptime) to **Claude Code, Cursor, Claude Desktop, Windsurf, LangGraph, OpenAI Agents SDK, Node.js, or Python** in **30 seconds**.
+Connect **all 15 production Remote MCP & `x402 v2` APIs** (95+ annotated `verb_noun` tools, Glama 14/14 Grade A + WebBrief, 100% uptime) to **Claude Code, Cursor, Claude Desktop, Windsurf, LangGraph, OpenAI Agents SDK, Node.js, or Python** in **30 seconds**.
 
 - **Brand Portal:** https://digitalfuture.app (mirror: https://digitalfuture.github.io)
-- **ARD 1.0 AI Catalog (14/14):** https://digitalfuture.app/.well-known/ai-catalog.json
-- **Live x402 Ecosystem Report (650 endpoints):** https://guard.digitalfuture.app/report
+- **ARD 1.0 AI Catalog (15/15):** https://digitalfuture.app/.well-known/ai-catalog.json
+- **Live x402 Ecosystem Report (655 endpoints):** https://guard.digitalfuture.app/report
 - **Hybrid ML Benchmark (`v0.8.0`, F1 `0.9568`, ROC-AUC `0.9898`, `92.3%` subtle recall, `1.67%` FPR):** https://guard.digitalfuture.app/benchmark
 
 ---
@@ -21,7 +21,7 @@ Connect **all 14 production Remote MCP & `x402 v2` APIs** (88+ annotated `verb_n
 
 ---
 
-## 2. All 14 Live Remote MCP Endpoints
+## 2. All 15 Live Remote MCP Endpoints
 
 | Service | Remote MCP (`streamable-http`) | What It Does | Price / Call | Glama / Catalog |
 | :--- | :--- | :--- | :---: | :--- |
@@ -39,6 +39,7 @@ Connect **all 14 production Remote MCP & `x402 v2` APIs** (88+ annotated `verb_n
 | **TokenGuard** | `https://tokenguard.cloud.run/mcp` | Pre-trade Solana SPL & EVM token honeypot, mint/freeze authority & liquidity oracle (`grade A+..F`, Cloud Run) | `$0.01–$0.02` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/tokenguard-mcp) |
 | **MarketPulse** | `https://marketpulse-mcp.cloud.run/mcp` | Hyperliquid funding carry, Polymarket top movers, Fear & Greed & DeFiLlama yields/stablecoins (Cloud Run) | `$0.005–$0.01` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/marketpulse-mcp) |
 | **SignalFeed** | `https://signals.digitalfuture.app/mcp` | Cryptographically blinded Ed25519 crypto trading signals & portfolio weights (`2,858` closed trades, `+891.69%`, Sharpe `2.55`) | `$0.05` | [Glama](https://glama.ai/mcp/connectors/io.github.digitalfuture/signalfeed-mcp) |
+| **WebBrief** | `https://webbrief.digitalfuture.app/mcp` | SSRF-safe URL-to-Markdown, OpenGraph/JSON-LD metadata, RSS/Atom/JSON-Feed & XML sitemap extractor with prompt-injection hygiene (`PI-001..PI-003`) | `$0.002–$0.01` | [GitHub](https://github.com/digitalfuture/webbrief-mcp) |
 
 ---
 
@@ -62,6 +63,8 @@ claude mcp add --transport http tokenguard https://tokenguard.cloud.run/mcp \
 claude mcp add --transport http marketpulse https://marketpulse-mcp.cloud.run/mcp \
   --header "X-API-Key: $DIGITALFUTURE_API_KEY"
 claude mcp add --transport http signalfeed https://signals.digitalfuture.app/mcp \
+  --header "X-API-Key: $DIGITALFUTURE_API_KEY"
+claude mcp add --transport http webbrief https://webbrief.digitalfuture.app/mcp \
   --header "X-API-Key: $DIGITALFUTURE_API_KEY"
 ```
 
