@@ -5,7 +5,7 @@ Connect **all 14 production Remote MCP & `x402 v2` APIs** (88+ annotated `verb_n
 - **Brand Portal:** https://digitalfuture.app (mirror: https://digitalfuture.github.io)
 - **ARD 1.0 AI Catalog (14/14):** https://digitalfuture.app/.well-known/ai-catalog.json
 - **Live x402 Ecosystem Report (650 endpoints):** https://guard.digitalfuture.app/report
-- **Hybrid ML Benchmark (F1 `0.9436`, ROC-AUC `0.9897`):** https://guard.digitalfuture.app/benchmark
+- **Hybrid ML Benchmark (`v0.8.0`, F1 `0.9568`, ROC-AUC `0.9898`, `92.3%` subtle recall, `1.67%` FPR):** https://guard.digitalfuture.app/benchmark
 
 ---
 
