@@ -1,49 +1,49 @@
 {
   "mcpServers": {
     "agentguard": {
-      "url": "https://agentguard.pulauberapi.workers.dev/mcp",
+      "url": "https://guard.digitalfuture.app/mcp",
       "headers": {
         "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
       }
     },
     "agentproof": {
-      "url": "https://agentproof.pulauberapi.workers.dev/mcp",
+      "url": "https://proof.digitalfuture.app/mcp",
       "headers": {
         "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
       }
     },
     "chaindecode": {
-      "url": "https://chaindecode.pulauberapi.workers.dev/mcp",
+      "url": "https://decode.digitalfuture.app/mcp",
       "headers": {
         "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
       }
     },
     "filingfeed": {
-      "url": "https://filingfeed.pulauberapi.workers.dev/mcp",
+      "url": "https://filings.digitalfuture.app/mcp",
       "headers": {
         "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
       }
     },
     "pkgshield": {
-      "url": "https://pkgshield.pulauberapi.workers.dev/mcp",
+      "url": "https://pkgshield.digitalfuture.app/mcp",
       "headers": {
         "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
       }
     },
     "scrubfix": {
-      "url": "https://scrubfix.pulauberapi.workers.dev/mcp",
+      "url": "https://scrubfix.digitalfuture.app/mcp",
       "headers": {
         "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
       }
     },
     "finmath": {
-      "url": "https://finmath.pulauberapi.workers.dev/mcp",
+      "url": "https://finmath.digitalfuture.app/mcp",
       "headers": {
         "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
       }
     },
     "agentlint": {
-      "url": "https://agentlint.pulauberapi.workers.dev/mcp",
+      "url": "https://lint.digitalfuture.app/mcp",
       "headers": {
         "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
       }
@@ -62,6 +62,24 @@
     },
     "sanctionsguard": {
       "url": "https://sanctionsguard.cloud.run/mcp",
+      "headers": {
+        "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
+      }
+    },
+    "tokenguard": {
+      "url": "https://tokenguard.cloud.run/mcp",
+      "headers": {
+        "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
+      }
+    },
+    "marketpulse": {
+      "url": "https://marketpulse-mcp.cloud.run/mcp",
+      "headers": {
+        "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
+      }
+    },
+    "signalfeed": {
+      "url": "https://signals.digitalfuture.app/mcp",
       "headers": {
         "X-API-Key": "${env:DIGITALFUTURE_API_KEY}"
       }

@@ -2,42 +2,42 @@
   "mcpServers": {
     "agentguard": {
       "type": "http",
-      "url": "https://agentguard.pulauberapi.workers.dev/mcp",
+      "url": "https://guard.digitalfuture.app/mcp",
       "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
     },
     "agentproof": {
       "type": "http",
-      "url": "https://agentproof.pulauberapi.workers.dev/mcp",
+      "url": "https://proof.digitalfuture.app/mcp",
       "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
     },
     "chaindecode": {
       "type": "http",
-      "url": "https://chaindecode.pulauberapi.workers.dev/mcp",
+      "url": "https://decode.digitalfuture.app/mcp",
       "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
     },
     "filingfeed": {
       "type": "http",
-      "url": "https://filingfeed.pulauberapi.workers.dev/mcp",
+      "url": "https://filings.digitalfuture.app/mcp",
       "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
     },
     "pkgshield": {
       "type": "http",
-      "url": "https://pkgshield.pulauberapi.workers.dev/mcp",
+      "url": "https://pkgshield.digitalfuture.app/mcp",
       "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
     },
     "scrubfix": {
       "type": "http",
-      "url": "https://scrubfix.pulauberapi.workers.dev/mcp",
+      "url": "https://scrubfix.digitalfuture.app/mcp",
       "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
     },
     "finmath": {
       "type": "http",
-      "url": "https://finmath.pulauberapi.workers.dev/mcp",
+      "url": "https://finmath.digitalfuture.app/mcp",
       "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
     },
     "agentlint": {
       "type": "http",
-      "url": "https://agentlint.pulauberapi.workers.dev/mcp",
+      "url": "https://lint.digitalfuture.app/mcp",
       "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
     },
     "docparse": {
@@ -53,6 +53,21 @@
     "sanctionsguard": {
       "type": "http",
       "url": "https://sanctionsguard.cloud.run/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "tokenguard": {
+      "type": "http",
+      "url": "https://tokenguard.cloud.run/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "marketpulse": {
+      "type": "http",
+      "url": "https://marketpulse-mcp.cloud.run/mcp",
+      "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
+    },
+    "signalfeed": {
+      "type": "http",
+      "url": "https://signals.digitalfuture.app/mcp",
       "headers": { "X-API-Key": "DF_LIVE_-REPLACE_WITH_YOUR_KEY" }
     }
   }
